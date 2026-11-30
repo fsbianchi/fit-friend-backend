@@ -4,13 +4,13 @@ import {DataSource} from 'typeorm';
 
 export const databaseProviders =[
     {
-        provide: 'DATA_SOURCE',
+        provide: '',
         useFactory: async () => {
             const dataSource = new DataSource({
                 type: 'mysql',
                 host: 'localhost',
-                port: 3306,
-                username: 'root',
+                port: ,
+                username: '',
                 password: '',
                 database: '',
                 entities: [
