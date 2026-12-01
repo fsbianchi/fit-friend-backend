@@ -4,20 +4,23 @@ import { SenhaForte } from "../validainfo/senhaValidainfo.js";
 import { ApiProperty } from "@nestjs/swagger";
 
 export class novoUsuariodto {
+
     @IsString()
     @ApiProperty({
         example: 'Erika Silva', // Exemplo fictício de nome para a documentação
         description: 'Tipo:String; Nome usado para identificar o usuário em telas, cadastros e etc' // Descrição explicativa no Swagger
     })
     nome: string;
+    
     @IsNumber()
     @ApiProperty({
         example: 18, // Exemplo de idade para a documentação
         description: 'Tipo:Number; Idade do usuario, apenas visual' // Descrição explicativa no Swagger
     })
+    
     idade: number;
-
-	@IsString()
+    
+    @IsString()
     @ApiProperty({
         example: 'Bauru', // Exemplo do nome da cidade
         description: 'Tipo:String; Cidade do usuário.' // Descrição explicativa no Swagger
@@ -27,6 +30,7 @@ export class novoUsuariodto {
     @IsEmail()
     @EmailUnico({message:"Ja existe um usuario com esse email."})
 
+    // Valida se o campo 'email' é do tipo texto (string)
     @IsString()
     @ApiProperty({
         example: 'robertosilva@hotmail.com', // Exemplo de e-mail para a documentação
@@ -43,8 +47,9 @@ export class novoUsuariodto {
     
     @IsString()
     @SenhaForte({message:"Senha fraca"})
+    
     @ApiProperty({
-        example: '#alocarsenha', // Exemplo de senha válida para ilustrar na documentação
+        example: 'Senha123Segura!', // Exemplo de senha válida para ilustrar na documentação
         description: 'Tipo:String; Senha usada para login, deve seguir padrão de segurança minimo, evitando padrões.' // Descrição explicativa no Swagger
     })
     senha: string; 
@@ -63,3 +68,4 @@ export class novoUsuariodto {
     })
     novocampo: string;
 }
+
