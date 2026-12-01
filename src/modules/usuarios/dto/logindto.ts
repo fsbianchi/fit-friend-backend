@@ -1,7 +1,5 @@
-
 import { ApiProperty } from "@nestjs/swagger";
 import { IsEmail, IsString } from "class-validator";
-
 export class Logindto {
     @IsEmail({}, { message: "Email inválido" })
     @ApiProperty({
@@ -11,12 +9,10 @@ export class Logindto {
                 description: 'Tipo:String/email; Email do usuário, usado para login, identificação e comunicados'
             })
     email: string;
-
     @IsString()
     @ApiProperty({
                 // Define um exemplo de senha para ilustrar o formato na documentação do Swagger
-                example: '#alocar depois',
-                // Define a descrição informando o tipo e os requisitos de segurança da senha
+                example: 'senha123Segura!',
                 description: 'Tipo:String; Senha usada para login, deve seguir padrão de segurança minimo, evitando padrões.'
             })
     senha: string;
