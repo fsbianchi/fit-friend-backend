@@ -24,7 +24,6 @@ export class novoUsuariodto {
     })
     cidade: string;
     
-    // Valida se o texto possui o formato de um e-mail válido (ex: usuario@dominio.com)
     @IsEmail()
     @EmailUnico({message:"Ja existe um usuario com esse email."})
 
