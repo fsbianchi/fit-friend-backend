@@ -1,4 +1,6 @@
+import { Entity, PrimaryGeneratedColumn, Column, OneToMany } from 'typeorm';
 import * as bcrypt from 'bcrypt';
+import type { Treino } from '../treinos/treino.entity.js';
 
 export class Usuario{
     id: string;
