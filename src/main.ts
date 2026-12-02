@@ -27,6 +27,7 @@ async function bootstrap() {
     .setVersion('1.0')
     .addTag('usuarios', 'Endpoints de gerenciamento de usuários')
     .addTag('treinos', 'Endpoints de gerenciamento e registros de treinos')
+    .addTag('timeline', 'Endpoints da timeline (feed de postagens)')
     .addBearerAuth()
     .build();
   const document = SwaggerModule.createDocument(app, config);
