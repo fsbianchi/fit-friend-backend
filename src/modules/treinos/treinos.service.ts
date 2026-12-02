@@ -2,7 +2,7 @@ import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { Treino } from './treino.entity.js';
-import { CreateTreinoDto } from './dto/create-treino.dto.js';
+import { CreateTreinoDto } from './dto/createTreino.dto.js';
 import { Usuario } from '../usuarios/usuario.entity.js';
 
 @Injectable()

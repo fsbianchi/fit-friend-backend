@@ -1,7 +1,7 @@
 import { Controller, Get, Post, Body, Param, Delete, HttpCode, HttpStatus } from '@nestjs/common';
 import { ApiTags, ApiOperation, ApiResponse } from '@nestjs/swagger';
-import { TreinoService } from './treino.service.js';
-import { CreateTreinoDto } from './dto/createtreino.dto.js';
+import { TreinoService } from './treinos.service.js';
+import { CreateTreinoDto } from './dto/createTreino.dto.js';
 import { Treino } from './treino.entity.js';
 
 @ApiTags('treinos') // Associa o controller à tag 'treinos' configurada no main.ts
